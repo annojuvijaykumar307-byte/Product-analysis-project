@@ -3,9 +3,7 @@
 
 ## Dataset used
 
-[Product Analysis Project](https://github.com/annojuvijaykumar307-byte/Product-analysis-project)
-
-
+[Click here to download the Excel Dataset](DD%281%29.xlsx)
  ## Dashboard Screenshot
  ![Product Analysis Dashboard](Screenshot%202026-12-05%20153432.png) Dashboard View
 
