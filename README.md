@@ -9,6 +9,18 @@
  ## Dashboard Screenshot
  ![Product Analysis Dashboard](Screenshot%202026-12-05%20153432.png) Dashboard View
 
+## Pivot Table Analysis 
+<img width="1150" height="363" alt="Screenshot 2026-12-07 224115" src="https://github.com/user-attachments/assets/d907536b-d6c4-410c-8a9d-b28a81b965c7" />
+
+## Charts
+<img width="1837" height="467" alt="Screenshot 2026-12-07 224620" src="https://github.com/user-attachments/assets/2f27bb49-cba9-4bbc-977f-7170ac474c6b" />
+
+## SLICERS
+<img width="1150" height="363" alt="Screenshot 2026-12-07 224115" src="https://github.com/user-attachments/assets/03bff320-81ca-483f-83ce-9c1a91941bc8" />
+
+## Cards
+<img width="903" height="162" alt="Screenshot 2026-12-07 224816" src="https://github.com/user-attachments/assets/b73ec632-0676-43ca-8649-d018575df406" />
+
 
 ##  Project Overview
 The Product Analysis Dashboard is an Excel-based data analytics project developed to analyze product sales performance and business profitability.
