@@ -17,8 +17,6 @@ The dataset was sourced from Kaggle. Microsoft Excel was used to organize the da
 
 The dashboard focuses on product-wise sales, monthly sales trends, category-wise profit, regional quantity distribution, and customer segment profitability.
 
-<img width="1162" height="573" alt="Screenshot 2026-12-05 153432" src="https://github.com/user-attachments/assets/3a0d8d63-51ce-49dd-957f-ff93f42a0bbb" />
-
 ##  Project Objectives
 - Analyze sales performance across different products.
 - Identify monthly sales trends.
