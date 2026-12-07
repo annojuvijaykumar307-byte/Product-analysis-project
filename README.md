@@ -2,6 +2,7 @@
 #  Product Analysis Dashboard Using Microsoft Excel
 
 ## Dataset used
+https://github.com/annojuvijaykumar307-byte/Product-analysis-project/blob/main/Dataset%20project.xlsx
 
  ## Dashboard Screenshot
  ![Product Analysis Dashboard](Screenshot%202026-12-05%20153432.png) Dashboard View
