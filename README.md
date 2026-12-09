@@ -7,10 +7,7 @@ https://github.com/annojuvijaykumar307-byte/Product-analysis-project/blob/main/D
  ## Dashboard Screenshot
  ![Product Analysis Dashboard](Screenshot%202026-12-05%20153432.png) Dashboard View
 
-## Pivot Table Analysis 
-<img width="1150" height="363" alt="Screenshot 2026-12-07 224115" src="https://github.com/user-attachments/assets/d907536b-d6c4-410c-8a9d-b28a81b965c7" />
-
-## Charts
+##  Pivot table and Charts
 <img width="1837" height="467" alt="Screenshot 2026-12-07 224620" src="https://github.com/user-attachments/assets/2f27bb49-cba9-4bbc-977f-7170ac474c6b" />
 
 ## SLICERS
