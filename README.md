@@ -1,4 +1,4 @@
-# sales-analysis-project
+# Product-analysis-project
 #  Product Analysis Dashboard Using Microsoft Excel
 
 ## Dataset used
